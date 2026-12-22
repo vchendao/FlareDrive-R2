@@ -1,5 +1,5 @@
 {
-  "name": "flaredrive-r2",
+  "name": "城岛网盘",
   "version": "0.0.2",
   "description": "😁基于cloudflare-r2实现的网盘，可以实现文件分享功能",
   "scripts": {
