@@ -18,7 +18,7 @@
     <div class="app-bar">
       <a class="app-title-container" style="display: flex; align-items: center;" href="/">
         <img src="/assets/homescreen.png" alt="城岛网盘" style="height: 24px" />
-        <h1 class="app-title" style="font-size: 20px;margin: 0 25px 0 8px; user-select: none;">FlareDrive</h1>
+        <h1 class="app-title" style="font-size: 20px;margin: 0 25px 0 8px; user-select: none;">城岛网盘 </h1>
       </a>
 
       <input type="search" v-model="search" aria-label="Search" placeholder="🍿 输入以全局搜索文件" />
@@ -602,8 +602,8 @@ export default {
             : url.searchParams.delete("p");
           window.history.pushState(null, "", url.toString());
         }
-        document.title = this.cwd.replace(/.*\/(?!$)|\//g, "") === "/" 
-            ? "FlareDrive-R2 城岛网盘"
+        document.title = this.cwd.replace(/.*\/(?!$)|\//g, "") === "" 
+            ? "城岛网盘"
             :`${this.cwd.replace(/.*\/(?!$)|\//g, "") || "/" } 城岛网盘`;
       },
       immediate: true,
